@@ -1,0 +1,42 @@
+name: Real-world pilot feedback
+description: Share non-confidential feedback after trying LotLint.
+title: "[Pilot] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying LotLint. This issue will be public. Never include customer details, private catalogue data, prices, VINs, access tokens, or actual spreadsheets.
+  - type: dropdown
+    id: format
+    attributes:
+      label: Input format tried
+      options:
+        - Synthetic CSV example
+        - Synthetic XLSX example
+        - Own CSV (processed locally)
+        - Own XLSX (processed locally)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LotLint version / operating system
+      placeholder: "0.3.0 / Windows 11"
+  - type: textarea
+    id: experience
+    attributes:
+      label: What did you try and what happened?
+      description: Describe your experience in general terms, including any false positives or missing checks.
+    validations:
+      required: true
+  - type: textarea
+    id: next
+    attributes:
+      label: What should improve before your next use?
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I have not included confidential data or actual catalogue records.
+          required: true

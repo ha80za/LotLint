@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 (preview)
+
+- Optional desktop interface for CSV/XLSX checking without command-line flags.
+- Privacy-conscious JSON diagnostic export that refuses to overwrite existing files.
+- New bilingual pilot guide and synthetic-data feedback form.
+- Seven additional regression tests for local file validation, options, and report export.
+
 ## 0.2.0 (2026-12-31)
 
 - Optional local XLSX reading with sheet selection.

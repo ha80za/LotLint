@@ -2,6 +2,18 @@
 
 Offline catalogue validation for auction operators and developers. Designed for English and Arabic data (including Arabic-Indic and Persian digits). Catch issues before importing catalogue data into auction systems. No particular vendor compatibility or official certification is claimed.
 
+## Desktop interface (new in 0.3.0)
+
+For users who prefer a graphical interface, download or clone the repository, open a terminal in the project folder, and run:
+
+```sh
+python -m lotlint.gui
+```
+
+On Windows, with Python 3 installed, you may double-click `Start-LotLint.cmd`. Install the optional Excel dependency first with `python -m pip install ".[excel]"` if you need XLSX. If Tk is unavailable, use the command-line interface below. Browse for your file, choose optional settings, check it, and save a new JSON diagnostics file. Your source file remains unchanged.
+
+**Try it with synthetic examples first:** see [the pilot guide](PILOT.md) for a short trial in English and Arabic.
+
 ## Quick start
 
 Requires Python 3.10+. CSV validation uses only the standard library. Optional Excel support requires openpyxl.
@@ -43,7 +55,7 @@ The suite creates synthetic XLSX fixtures in temporary directories. No client or
 
 ## Status and limitations
 
-Early-stage v0.2.0. The included examples contain synthetic data. No external adoption or official vendor support is claimed. Only UTF-8 CSV and standard XLSX are supported; legacy XLS files, full currency registry validation, and vendor-specific integrations are possible future work if users need them. The tool reports data-format issues; it does not certify auction results, calculate taxes, evaluate bids, or verify valuations.
+Early-stage v0.3.0 preview. The desktop interface currently uses English labels; the validator supports English and Arabic data. The included examples contain synthetic data. No external adoption or official vendor support is claimed. Only UTF-8 CSV and standard XLSX are supported; legacy XLS files, full currency registry validation, and vendor-specific integrations are possible future work if users need them. The tool reports data-format issues; it does not certify auction results, calculate taxes, evaluate bids, or verify valuations.
 
 ## Contributing
 
