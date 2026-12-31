@@ -4,12 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lotlint"
-version = "0.1.0"
-description = "Offline bilingual auction catalogue CSV validator"
+version = "0.2.0"
+description = "Offline bilingual auction catalogue CSV/XLSX validator"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
 license = {text = "MIT"}
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3.1,<4"]
 
 [project.scripts]
 lotlint = "lotlint.__main__:main"
